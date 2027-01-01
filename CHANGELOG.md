@@ -1,5 +1,11 @@
 # @portabletext/astro
 
+## 0.2.1
+
+### Patch Changes
+
+- [#11](https://github.com/portabletext/astro-portabletext/pull/11) [`a76a5d3`](https://github.com/portabletext/astro-portabletext/commit/a76a5d34605d57c9c57502e95543a2cab99d7c58) Thanks [@stipsan](https://github.com/stipsan)! - Harden the default `link` mark to match `@portabletext/to-html`: when the `href` isn't relative, a fragment, or one of `http`, `https`, `mailto` and `tel`, the children render as plain text without the anchor. The check is `uriLooksSafe` from `@portabletext/toolkit`, and a non-string `href` renders without an `href` instead of throwing.
+
 ## 0.2.0
 
 ### Minor Changes
